@@ -1,0 +1,34 @@
+/* Aktiv tab fade-in animasiyası */
+.specials .tab-pane.active {
+  -webkit-animation: fadeIn 0.5s ease-out;
+  animation: fadeIn 0.5s ease-out; /* 'fease-out' səhv yazılmışdı, düzəldildi */
+}
+
+/* Tab içindəki başlıqlar */
+.specials .details h3 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Tab içindəki paragraf mətni */
+.specials .details p {
+  color: #aaaaaa;
+}
+
+/* Sonuncu paragraf üçün margin */
+.specials .details p:last-child {
+  margin-bottom: 0;
+}
+
+/* Əlavə: fadeIn animasiyası */
+@-webkit-keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

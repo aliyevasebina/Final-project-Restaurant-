@@ -1,0 +1,195 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+.heading {
+  text-align: center;
+  height: 130px;
+}
+
+.heading .title {
+  font-size: 2rem;
+  font-family: "Cinzel", serif;
+  font-weight: 400;
+  position: relative;
+  padding: 14px 40px;
+}
+
+.heading .subtitle {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.5rem;
+  color: #d1a054;
+  letter-spacing: 2px;
+}
+
+.heading .title::before,
+.heading .title::after {
+  content: "";
+  position: absolute;
+  width: 40%;
+  left: 30%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #1f1d1d, transparent);
+}
+
+.heading .title::before {
+  top: 0;
+}
+
+.heading .title::after {
+  bottom: 0;
+}
+
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 450px;
+}
+
+.track {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.slide {
+  flex: 0 0 20%;
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  border-radius: 6px;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+
+.slide:hover {
+  transform: scale(1.07);
+  filter: brightness(1.1);
+  cursor: pointer;
+}
+
+/* Responsiv */
+@media (max-width: 1024px) {
+  .slide {
+    flex: 0 0 33.33%;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide {
+    flex: 0 0 80%;
+  }
+}
+
+.food-carousel-section {
+  padding: 2rem;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  color: #d1a054;
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.5rem;
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.carousel {
+  overflow: hidden;
+  width: 100%;
+}
+
+.track {
+  display: flex;
+  gap: 16px;
+}
+
+.slide {
+  position: relative;
+  flex: 0 0 200px;
+  height: 200px;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.slide:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.slide:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.overlay p {
+  margin: 2px 0;
+  font-size: 0.8rem;
+}
+
+.overlay span {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .slide {
+    flex: 0 0 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide {
+    flex: 0 0 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide {
+    flex: 0 0 100px;
+    height: 100px;
+  }
+}

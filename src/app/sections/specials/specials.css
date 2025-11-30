@@ -1,0 +1,55 @@
+/* Specials bölməsi overflow */
+.specials {
+  overflow: hidden;
+}
+
+/* Nav-tabs border */
+.specials .nav-tabs {
+  border: 0;
+}
+
+/* Nav-link dizaynı */
+.specials .nav-link {
+  border: 0;
+  padding: 12px 15px;
+  transition: 0.3s;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border-right: 2px solid #cda45e;
+  border-radius: 0;
+}
+
+/* Hover effekti */
+.specials .nav-link:hover {
+  color: #cda45e;
+}
+/* Specials bölməsi overflow */
+.specials {
+  overflow: hidden;
+}
+
+/* Nav-tabs border */
+.specials .nav-tabs {
+  border: none; /* 0 əvəzinə 'none' daha düzgün CSS */
+}
+
+/* Nav-link dizaynı */
+.specials .nav-link {
+  border: none;
+  padding: 12px 15px;
+  transition: color 0.3s; /* yalnız color transition */
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border-right: 2px solid #cda45e;
+  border-radius: 0;
+}
+
+/* Hover effekti */
+.specials .nav-link:hover,
+.specials .nav-link.active {
+  color: #cda45e; /* hover və aktiv tab eyni rəngdə olsun */
+}
